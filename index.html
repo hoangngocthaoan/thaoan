@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <meta charset="utf-8">
+    <title>Đăng ký khóa học</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            background-color: aliceblue;
+        }
+        .khung-form {
+            background-color: white;
+            border: 1px solid gray;
+            border-top: 5px solid green;
+            padding: 20px 30px;
+            margin: 30px 25%;
+        }
+        h1 {
+            text-align: center;
+            color: green;
+        }
+        label {
+            font-weight: bold;
+        }
+        .o-nhap {
+            width: 100%;
+            padding: 8px;
+            margin-top: 5px;
+            margin-bottom: 15px;
+            border: 1px solid gray;
+        }
+        .nut-bam {
+            text-align: center;
+            margin-top: 15px;
+        }
+        input[type="submit"] {
+            background-color: green;
+            color: white;
+            padding: 10px 20px;
+            border: none;
+            font-size: 16px;
+        }
+        input[type="reset"] {
+            background-color: gray;
+            color: white;
+            padding: 10px 20px;
+            border: none;
+            font-size: 16px;
+        }
+    </style>
+</head>
+<body>
+
+    <div class="khung-form">
+        <h1>ĐĂNG KÝ KHÓA HỌC</h1>
+        <p style="text-align: center; font-style: italic;">Vui lòng điền đầy đủ thông tin bên dưới</p>
+        <hr>
+
+        <form>
+            <label>Họ và tên học viên:</label><br>
+            <input type="text" class="o-nhap" placeholder="Nhập họ và tên..."><br>
+
+            <label>Email:</label><br>
+            <input type="email" class="o-nhap" placeholder="vidu@gmail.com"><br>
+
+            <label>Số điện thoại:</label><br>
+            <input type="tel" class="o-nhap" placeholder="Nhập số điện thoại..."><br>
+
+            <label>Giới tính:</label>
+            <input type="radio" name="gioitinh"> Nam
+            <input type="radio" name="gioitinh"> Nữ
+            <br><br>
+
+            <label>Chọn khóa học:</label><br>
+            <select class="o-nhap">
+                <option>Toán</option>
+                <option>Lý</option>
+                <option>Tin học </option>
+                <option>Hóa</option>
+                <option>Anh văn</option>
+            </select><br>
+
+            <label>Ca học mong muốn:</label><br>
+            <input type="checkbox"> Sáng (8h00 - 10h00)<br>
+            <input type="checkbox"> Chiều (14h00 - 16h00)<br>
+            <input type="checkbox"> Tối (18h30 - 20h30)<br><br>
+
+            <label>Ghi chú thêm:</label><br>
+            <textarea class="o-nhap" rows="3" placeholder="Nhập yêu cầu hoặc câu hỏi của bạn..."></textarea>
+
+            <div class="nut-bam">
+                <input type="submit" value="Đăng ký ngay">
+                <input type="reset" value="Nhập lại">
+            </div>
+        </form>
+    </div>
+
+</body>
+</html>
